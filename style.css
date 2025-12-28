@@ -1,0 +1,122 @@
+/* Общие стили */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e3f2fd, #f5f7fa);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Контейнер */
+body > * {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Заголовки */
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-top: 20px;
+}
+
+/* Поля ввода и select */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2196f3;
+    box-shadow: 0 0 5px rgba(33, 150, 243, 0.3);
+}
+
+/* Кнопки */
+button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    background: #2196f3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1976d2;
+}
+
+/* Баланс */
+#balance {
+    color: #2e7d32;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Ошибки */
+.error,
+.uncorrect,
+#amountError {
+    color: #d32f2f;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Разделители */
+hr {
+    border: none;
+    height: 1px;
+    background: #ddd;
+    margin: 20px 0;
+}
+
+/* Список расходов */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Кнопка удаления */
+li button {
+    background: #e53935;
+    margin-top: 10px;
+}
+
+li button:hover {
+    background: #c62828;
+}
+
+/* Максимум и минимум */
+#max {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+#min {
+    color: #2e7d32;
+    font-weight: bold;
+}
