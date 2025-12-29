@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,38 +7,46 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Учёт расходов</h2>
-    <h3>Начальный баланс</h3>
-    <input type="number" id="startBalance" placeholder="Введите сумму">
-    <button onclick="setBalance()">Внести сумму</button>
-    <h3> Ваш баланс: <span id="balance"></span></h3>
-    <p class="uncorrect"></p>
-    <hr>
-    <input type="text" id="rashod" placeholder="Описание расходов">
-    <select id="category">
-        <option value="Еда">Еда</option>
-        <option value="Транспорт">Транспорт</option>
-        <option value="Развлечения">Развлечения</option>
-        <option value="Коммунальные услуги">Коммунальные услуги</option>
-        <option value="Другое">Другое</option>
-    </select>
-    <input type="text" id="other" placeholder="Введите категорию"
-     style="display: none;">
-    <input type="number" id="amount" placeholder="Сумма">
-    <hr>
-    <span id="amountError"></span>
-    <button onclick="addRashod()">Добавить</button>
 
-    <p class="error"></p>
+<h2>Учёт расходов</h2>
 
-    <hr>
+<h3>Начальный баланс</h3>
+<input type="number" id="startBalance" placeholder="Введите сумму">
+<button onclick="setBalance()">Внести сумму</button>
+<p class="uncorrect" style="color: red;"></p>
 
-    <h3>Список расходов</h3>
-    <ul id="list"></ul>
+<h3>Ваш баланс: <span id="balance">0</span></h3>
 
-    <h3>Максимальный расход: <span id="max"></span> тенге</h3>
-    <h3>Минимальный расход: <span id="min"></span> тенге</h3>
+<hr>
 
-    <script src="main.js"></script>
+<h3>Добавить расход</h3>
+<input type="text" id="rashod" placeholder="Описание расходов">
+
+<select id="category"></select>
+
+<input type="text" id="newCategory" placeholder="Новая категория">
+<button onclick="addCategory()">Добавить категорию</button>
+
+<br><br>
+
+<input type="number" id="amount" placeholder="Сумма">
+
+
+<br><br>
+
+<button onclick="addRashod()">Добавить расход</button>
+
+<p id="errorMessage" class="errorMessage" style="color: red;"></p>
+
+
+<hr>
+
+<h3>Список расходов</h3>
+<ul id="list"></ul>
+
+<h3>Максимальный расход: <span id="max">0</span> тенге</h3>
+<h3>Минимальный расход: <span id="min">0</span> тенге</h3>
+
+<script src="main.js"></script>
 </body>
 </html>

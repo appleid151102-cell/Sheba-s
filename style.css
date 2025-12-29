@@ -72,10 +72,12 @@ button:hover {
 /* Ошибки */
 .error,
 .uncorrect,
+.errorMessage,
 #amountError {
-    color: #d32f2f;
-    font-size: 14px;
+    color: red;
+    font-size: 15px;
     margin-top: 5px;
+    font-weight: bold;
 }
 
 /* Разделители */
@@ -112,7 +114,7 @@ li button:hover {
 
 /* Максимум и минимум */
 #max {
-    color: #d32f2f;
+    color: red;
     font-weight: bold;
 }
 
