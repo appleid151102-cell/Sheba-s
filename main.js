@@ -95,11 +95,6 @@ function addRashod() {
     document.getElementById("errorMessage")
 
 
-    if (rashod1 === "") {
-        errorMessage.textContent = "Введите описание расхода";
-        return;
-    }
-
     if (isNaN(amount) || amount <= 0) {
         errorMessage.textContent = "Введите корректную сумму";
         return;
