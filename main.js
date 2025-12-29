@@ -52,19 +52,16 @@ function render() {
         list1.appendChild(li);
     });
 }
-
 function setBalance() {
     const value = Number(document.getElementById("startBalance").value);
-
     if (value > 0) {
-        balance = value;
+        balance += value;
         uncorrect1.textContent = "";
         save();
         render();
     } else {
         uncorrect1.textContent = "Введите корректную сумму";
     }
-
     document.getElementById("startBalance").value = "";
 }
 
@@ -87,7 +84,7 @@ function addCategory() {
 
 function addRashod() {
     const rashod1 = document.getElementById("rashod").value.trim();
-    const category1 = categorySelect.value;
+    const category1 = categorySelect.value; 
     const amount = Number(document.getElementById("amount").value);
 
     const errorMessage = document.getElementById("errorMessage");
